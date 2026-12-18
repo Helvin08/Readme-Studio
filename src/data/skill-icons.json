@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "aws",
+    "name": "AWS",
+    "file": "AWS-Light.svg"
+  },
+  {
+    "id": "ableton",
+    "name": "Ableton",
+    "file": "Ableton-Light.svg"
+  },
+  {
+    "id": "activitypub",
+    "name": "ActivityPub",
+    "file": "ActivityPub-Light.svg"
+  },
+  {
+    "id": "actix",
+    "name": "Actix",
+    "file": "Actix-Light.svg"
+  },
+  {
+    "id": "adonis",
+    "name": "Adonis",
+    "file": "Adonis.svg"
+  },
+  {
+    "id": "aftereffects",
+    "name": "AfterEffects",
+    "file": "AfterEffects.svg"
+  },
+  {
+    "id": "aiscript",
+    "name": "AiScript",
+    "file": "AiScript-Light.svg"
+  },
+  {
+    "id": "alpinejs",
+    "name": "AlpineJS",
+    "file": "AlpineJS-Light.svg"
+  },
+  {
+    "id": "anaconda",
+    "name": "Anaconda",
+    "file": "Anaconda-Light.svg"
+  },
+  {
+    "id": "androidstudio",
+    "name": "AndroidStudio",
+    "file": "AndroidStudio-Light.svg"
+  },
+  {
+    "id": "angular",
+    "name": "Angular",
+    "file": "Angular-Light.svg"
+  },
+  {
+    "id": "ansible",
+    "name": "Ansible",
+    "file": "Ansible.svg"
+  },
+  {
+    "id": "apollo",
+    "name": "Apollo",
+    "file": "Apollo.svg"
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "file": "Apple-Light.svg"
+  },
+  {
+    "id": "appwrite",
+    "name": "Appwrite",
+    "file": "Appwrite.svg"
+  },
+  {
+    "id": "arch",
+    "name": "Arch",
+    "file": "Arch-Light.svg"
+  },
+  {
+    "id": "arduino",
+    "name": "Arduino",
+    "file": "Arduino.svg"
+  },
+  {
+    "id": "astro",
+    "name": "Astro",
+    "file": "Astro.svg"
+  },
+  {
+    "id": "atom",
+    "name": "Atom",
+    "file": "Atom.svg"
+  },
+  {
+    "id": "audition",
+    "name": "Audition",
+    "file": "Audition.svg"
+  },
+  {
+    "id": "autocad",
+    "name": "AutoCAD",
+    "file": "AutoCAD-Light.svg"
+  },
+  {
+    "id": "azul",
+    "name": "Azul",
+    "file": "Azul.svg"
+  },
+  {
+    "id": "azure",
+    "name": "Azure",
+    "file": "Azure-Light.svg"
+  },
+  {
+    "id": "bsd",
+    "name": "BSD",
+    "file": "BSD-Light.svg"
+  },
+  {
+    "id": "babel",
+    "name": "Babel",
+    "file": "Babel.svg"
+  },
+  {
+    "id": "bash",
+    "name": "Bash",
+    "file": "Bash-Light.svg"
+  },
+  {
+    "id": "bevy",
+    "name": "Bevy",
+    "file": "Bevy-Light.svg"
+  },
+  {
+    "id": "bitbucket",
+    "name": "BitBucket",
+    "file": "BitBucket-Light.svg"
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "file": "Blender-Light.svg"
+  },
+  {
+    "id": "bootstrap",
+    "name": "Bootstrap",
+    "file": "Bootstrap.svg"
+  },
+  {
+    "id": "bun",
+    "name": "Bun",
+    "file": "Bun-Light.svg"
+  },
+  {
+    "id": "c",
+    "name": "C",
+    "file": "C.svg"
+  },
+  {
+    "id": "clion",
+    "name": "CLion",
+    "file": "CLion-Light.svg"
+  },
+  {
+    "id": "cmake",
+    "name": "CMake",
+    "file": "CMake-Light.svg"
+  },
+  {
+    "id": "cpp",
+    "name": "CPP",
+    "file": "CPP.svg"
+  },
+  {
+    "id": "cs",
+    "name": "CS",
+    "file": "CS.svg"
+  },
+  {
+    "id": "css",
+    "name": "CSS",
+    "file": "CSS.svg"
+  },
+  {
+    "id": "cassandra",
+    "name": "Cassandra",
+    "file": "Cassandra-Light.svg"
+  },
+  {
+    "id": "clojure",
+    "name": "Clojure",
+    "file": "Clojure-Light.svg"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "file": "Cloudflare-Light.svg"
+  },
+  {
+    "id": "codepen",
+    "name": "CodePen",
+    "file": "CodePen-Light.svg"
+  },
+  {
+    "id": "coffeescript",
+    "name": "CoffeeScript",
+    "file": "CoffeeScript-Light.svg"
+  },
+  {
+    "id": "crystal",
+    "name": "Crystal",
+    "file": "Crystal-Light.svg"
+  },
+  {
+    "id": "cypress",
+    "name": "Cypress",
+    "file": "Cypress-Light.svg"
+  },
+  {
+    "id": "d3",
+    "name": "D3",
+    "file": "D3-Light.svg"
+  },
+  {
+    "id": "deno",
+    "name": "DENO",
+    "file": "DENO-Light.svg"
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "file": "Dart-Light.svg"
+  },
+  {
+    "id": "debian",
+    "name": "Debian",
+    "file": "Debian-Light.svg"
+  },
+  {
+    "id": "devto",
+    "name": "DevTo",
+    "file": "DevTo-Light.svg"
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "file": "Discord.svg"
+  },
+  {
+    "id": "discordbots",
+    "name": "DiscordBots",
+    "file": "DiscordBots.svg"
+  },
+  {
+    "id": "discordjs",
+    "name": "DiscordJS",
+    "file": "DiscordJS-Light.svg"
+  },
+  {
+    "id": "django",
+    "name": "Django",
+    "file": "Django.svg"
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "file": "Docker.svg"
+  },
+  {
+    "id": "dotnet",
+    "name": "DotNet",
+    "file": "DotNet.svg"
+  },
+  {
+    "id": "dynamodb",
+    "name": "DynamoDB",
+    "file": "DynamoDB-Light.svg"
+  },
+  {
+    "id": "eclipse",
+    "name": "Eclipse",
+    "file": "Eclipse-Light.svg"
+  },
+  {
+    "id": "elasticsearch",
+    "name": "Elasticsearch",
+    "file": "Elasticsearch-Light.svg"
+  },
+  {
+    "id": "electron",
+    "name": "Electron",
+    "file": "Electron.svg"
+  },
+  {
+    "id": "elixir",
+    "name": "Elixir",
+    "file": "Elixir-Light.svg"
+  },
+  {
+    "id": "elysia",
+    "name": "Elysia",
+    "file": "Elysia-Light.svg"
+  },
+  {
+    "id": "emacs",
+    "name": "Emacs",
+    "file": "Emacs.svg"
+  },
+  {
+    "id": "ember",
+    "name": "Ember",
+    "file": "Ember.svg"
+  },
+  {
+    "id": "emotion",
+    "name": "Emotion",
+    "file": "Emotion-Light.svg"
+  },
+  {
+    "id": "expressjs",
+    "name": "ExpressJS",
+    "file": "ExpressJS-Light.svg"
+  },
+  {
+    "id": "fastapi",
+    "name": "FastAPI",
+    "file": "FastAPI.svg"
+  },
+  {
+    "id": "fediverse",
+    "name": "Fediverse",
+    "file": "Fediverse-Light.svg"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "file": "Figma-Light.svg"
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "file": "Firebase-Light.svg"
+  },
+  {
+    "id": "flask",
+    "name": "Flask",
+    "file": "Flask-Light.svg"
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "file": "Flutter-Light.svg"
+  },
+  {
+    "id": "forth",
+    "name": "Forth",
+    "file": "Forth.svg"
+  },
+  {
+    "id": "fortran",
+    "name": "Fortran",
+    "file": "Fortran.svg"
+  },
+  {
+    "id": "gcp",
+    "name": "GCP",
+    "file": "GCP-Light.svg"
+  },
+  {
+    "id": "gtk",
+    "name": "GTK",
+    "file": "GTK-Light.svg"
+  },
+  {
+    "id": "gamemakerstudio",
+    "name": "GameMakerStudio",
+    "file": "GameMakerStudio.svg"
+  },
+  {
+    "id": "gatsby",
+    "name": "Gatsby",
+    "file": "Gatsby.svg"
+  },
+  {
+    "id": "gherkin",
+    "name": "Gherkin",
+    "file": "Gherkin-Light.svg"
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "file": "Git.svg"
+  },
+  {
+    "id": "gitlab",
+    "name": "GitLab",
+    "file": "GitLab-Light.svg"
+  },
+  {
+    "id": "github",
+    "name": "Github",
+    "file": "Github-Light.svg"
+  },
+  {
+    "id": "githubactions",
+    "name": "GithubActions",
+    "file": "GithubActions-Light.svg"
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "file": "Gmail-Light.svg"
+  },
+  {
+    "id": "golang",
+    "name": "GoLang",
+    "file": "GoLang.svg"
+  },
+  {
+    "id": "godot",
+    "name": "Godot",
+    "file": "Godot-Light.svg"
+  },
+  {
+    "id": "gradle",
+    "name": "Gradle",
+    "file": "Gradle-Light.svg"
+  },
+  {
+    "id": "grafana",
+    "name": "Grafana",
+    "file": "Grafana-Light.svg"
+  },
+  {
+    "id": "graphql",
+    "name": "GraphQL",
+    "file": "GraphQL-Light.svg"
+  },
+  {
+    "id": "gulp",
+    "name": "Gulp",
+    "file": "Gulp.svg"
+  },
+  {
+    "id": "html",
+    "name": "HTML",
+    "file": "HTML.svg"
+  },
+  {
+    "id": "haskell",
+    "name": "Haskell",
+    "file": "Haskell-Light.svg"
+  },
+  {
+    "id": "haxe",
+    "name": "Haxe",
+    "file": "Haxe-Light.svg"
+  },
+  {
+    "id": "haxeflixel",
+    "name": "HaxeFlixel",
+    "file": "HaxeFlixel-Light.svg"
+  },
+  {
+    "id": "heroku",
+    "name": "Heroku",
+    "file": "Heroku.svg"
+  },
+  {
+    "id": "hibernate",
+    "name": "Hibernate",
+    "file": "Hibernate-Light.svg"
+  },
+  {
+    "id": "htmx",
+    "name": "Htmx",
+    "file": "Htmx-Light.svg"
+  },
+  {
+    "id": "ipfs",
+    "name": "IPFS",
+    "file": "IPFS-Light.svg"
+  },
+  {
+    "id": "idea",
+    "name": "Idea",
+    "file": "Idea-Light.svg"
+  },
+  {
+    "id": "illustrator",
+    "name": "Illustrator",
+    "file": "Illustrator.svg"
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "file": "Instagram.svg"
+  },
+  {
+    "id": "jquery",
+    "name": "JQuery",
+    "file": "JQuery.svg"
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "file": "Java-Light.svg"
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "file": "JavaScript.svg"
+  },
+  {
+    "id": "jenkins",
+    "name": "Jenkins",
+    "file": "Jenkins-Light.svg"
+  },
+  {
+    "id": "jest",
+    "name": "Jest",
+    "file": "Jest.svg"
+  },
+  {
+    "id": "julia",
+    "name": "Julia",
+    "file": "Julia-Light.svg"
+  },
+  {
+    "id": "kafka",
+    "name": "Kafka",
+    "file": "Kafka.svg"
+  },
+  {
+    "id": "kali",
+    "name": "Kali",
+    "file": "Kali-Light.svg"
+  },
+  {
+    "id": "kotlin",
+    "name": "Kotlin",
+    "file": "Kotlin-Light.svg"
+  },
+  {
+    "id": "ktor",
+    "name": "Ktor",
+    "file": "Ktor-Light.svg"
+  },
+  {
+    "id": "kubernetes",
+    "name": "Kubernetes",
+    "file": "Kubernetes.svg"
+  },
+  {
+    "id": "latex",
+    "name": "LaTeX",
+    "file": "LaTeX-Light.svg"
+  },
+  {
+    "id": "laravel",
+    "name": "Laravel",
+    "file": "Laravel-Light.svg"
+  },
+  {
+    "id": "less",
+    "name": "Less",
+    "file": "Less-Light.svg"
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "file": "LinkedIn.svg"
+  },
+  {
+    "id": "linux",
+    "name": "Linux",
+    "file": "Linux-Light.svg"
+  },
+  {
+    "id": "lit",
+    "name": "Lit",
+    "file": "Lit-Light.svg"
+  },
+  {
+    "id": "lua",
+    "name": "Lua",
+    "file": "Lua-Light.svg"
+  },
+  {
+    "id": "markdown",
+    "name": "Markdown",
+    "file": "Markdown-Light.svg"
+  },
+  {
+    "id": "mastodon",
+    "name": "Mastodon",
+    "file": "Mastodon-Light.svg"
+  },
+  {
+    "id": "materialui",
+    "name": "MaterialUI",
+    "file": "MaterialUI-Light.svg"
+  },
+  {
+    "id": "matlab",
+    "name": "Matlab",
+    "file": "Matlab-Light.svg"
+  },
+  {
+    "id": "maven",
+    "name": "Maven",
+    "file": "Maven-Light.svg"
+  },
+  {
+    "id": "mint",
+    "name": "Mint",
+    "file": "Mint-Light.svg"
+  },
+  {
+    "id": "misskey",
+    "name": "Misskey",
+    "file": "Misskey-Light.svg"
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "file": "MongoDB.svg"
+  },
+  {
+    "id": "mysql",
+    "name": "MySQL",
+    "file": "MySQL-Light.svg"
+  },
+  {
+    "id": "neovim",
+    "name": "NeoVim",
+    "file": "NeoVim-Light.svg"
+  },
+  {
+    "id": "nestjs",
+    "name": "NestJS",
+    "file": "NestJS-Light.svg"
+  },
+  {
+    "id": "netlify",
+    "name": "Netlify",
+    "file": "Netlify-Light.svg"
+  },
+  {
+    "id": "nextjs",
+    "name": "NextJS",
+    "file": "NextJS-Light.svg"
+  },
+  {
+    "id": "nginx",
+    "name": "Nginx",
+    "file": "Nginx.svg"
+  },
+  {
+    "id": "nim",
+    "name": "Nim",
+    "file": "Nim-Light.svg"
+  },
+  {
+    "id": "nix",
+    "name": "Nix",
+    "file": "Nix-Light.svg"
+  },
+  {
+    "id": "nodejs",
+    "name": "NodeJS",
+    "file": "NodeJS-Light.svg"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "file": "Notion-Light.svg"
+  },
+  {
+    "id": "npm",
+    "name": "Npm",
+    "file": "Npm-Light.svg"
+  },
+  {
+    "id": "nuxtjs",
+    "name": "NuxtJS",
+    "file": "NuxtJS-Light.svg"
+  },
+  {
+    "id": "ocaml",
+    "name": "OCaml",
+    "file": "OCaml.svg"
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "file": "Obsidian-Light.svg"
+  },
+  {
+    "id": "octave",
+    "name": "Octave",
+    "file": "Octave-Light.svg"
+  },
+  {
+    "id": "opencv",
+    "name": "OpenCV",
+    "file": "OpenCV-Light.svg"
+  },
+  {
+    "id": "openshift",
+    "name": "OpenShift",
+    "file": "OpenShift.svg"
+  },
+  {
+    "id": "openstack",
+    "name": "OpenStack",
+    "file": "OpenStack-Light.svg"
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "file": "PHP-Light.svg"
+  },
+  {
+    "id": "perl",
+    "name": "Perl",
+    "file": "Perl.svg"
+  },
+  {
+    "id": "photoshop",
+    "name": "Photoshop",
+    "file": "Photoshop.svg"
+  },
+  {
+    "id": "phpstorm",
+    "name": "PhpStorm",
+    "file": "PhpStorm-Light.svg"
+  },
+  {
+    "id": "pinia",
+    "name": "Pinia",
+    "file": "Pinia-Light.svg"
+  },
+  {
+    "id": "pkl",
+    "name": "Pkl",
+    "file": "Pkl-Light.svg"
+  },
+  {
+    "id": "plan9",
+    "name": "Plan9",
+    "file": "Plan9-Light.svg"
+  },
+  {
+    "id": "planetscale",
+    "name": "PlanetScale",
+    "file": "PlanetScale-Light.svg"
+  },
+  {
+    "id": "pnpm",
+    "name": "Pnpm",
+    "file": "Pnpm-Light.svg"
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "file": "PostgreSQL-Light.svg"
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "file": "Postman.svg"
+  },
+  {
+    "id": "powershell",
+    "name": "Powershell",
+    "file": "Powershell-Light.svg"
+  },
+  {
+    "id": "premiere",
+    "name": "Premiere",
+    "file": "Premiere.svg"
+  },
+  {
+    "id": "prisma",
+    "name": "Prisma",
+    "file": "Prisma.svg"
+  },
+  {
+    "id": "processing",
+    "name": "Processing",
+    "file": "Processing-Light.svg"
+  },
+  {
+    "id": "prometheus",
+    "name": "Prometheus",
+    "file": "Prometheus.svg"
+  },
+  {
+    "id": "pug",
+    "name": "Pug",
+    "file": "Pug-Light.svg"
+  },
+  {
+    "id": "pycharm",
+    "name": "PyCharm",
+    "file": "PyCharm-Light.svg"
+  },
+  {
+    "id": "pytorch",
+    "name": "PyTorch",
+    "file": "PyTorch-Light.svg"
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "file": "Python-Light.svg"
+  },
+  {
+    "id": "qt",
+    "name": "QT",
+    "file": "QT-Light.svg"
+  },
+  {
+    "id": "r",
+    "name": "R",
+    "file": "R-Light.svg"
+  },
+  {
+    "id": "ros",
+    "name": "ROS",
+    "file": "ROS-Light.svg"
+  },
+  {
+    "id": "rabbitmq",
+    "name": "RabbitMQ",
+    "file": "RabbitMQ-Light.svg"
+  },
+  {
+    "id": "rails",
+    "name": "Rails",
+    "file": "Rails.svg"
+  },
+  {
+    "id": "raspberrypi",
+    "name": "RaspberryPi",
+    "file": "RaspberryPi-Light.svg"
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "file": "React-Light.svg"
+  },
+  {
+    "id": "reactivex",
+    "name": "ReactiveX",
+    "file": "ReactiveX-Light.svg"
+  },
+  {
+    "id": "redhat",
+    "name": "RedHat",
+    "file": "RedHat-Light.svg"
+  },
+  {
+    "id": "redis",
+    "name": "Redis",
+    "file": "Redis-Light.svg"
+  },
+  {
+    "id": "redux",
+    "name": "Redux",
+    "file": "Redux.svg"
+  },
+  {
+    "id": "regex",
+    "name": "Regex",
+    "file": "Regex-Light.svg"
+  },
+  {
+    "id": "remix",
+    "name": "Remix",
+    "file": "Remix-Light.svg"
+  },
+  {
+    "id": "replit",
+    "name": "Replit",
+    "file": "Replit-Light.svg"
+  },
+  {
+    "id": "rider",
+    "name": "Rider",
+    "file": "Rider-Light.svg"
+  },
+  {
+    "id": "robloxstudio",
+    "name": "RobloxStudio",
+    "file": "RobloxStudio.svg"
+  },
+  {
+    "id": "rocket",
+    "name": "Rocket",
+    "file": "Rocket.svg"
+  },
+  {
+    "id": "rollupjs",
+    "name": "RollupJS",
+    "file": "RollupJS-Light.svg"
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "file": "Ruby.svg"
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "file": "Rust.svg"
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite",
+    "file": "SQLite.svg"
+  },
+  {
+    "id": "svg",
+    "name": "SVG",
+    "file": "SVG-Light.svg"
+  },
+  {
+    "id": "sass",
+    "name": "Sass",
+    "file": "Sass.svg"
+  },
+  {
+    "id": "scala",
+    "name": "Scala",
+    "file": "Scala-Light.svg"
+  },
+  {
+    "id": "scikitlearn",
+    "name": "SciKitLearn",
+    "file": "SciKitLearn-Light.svg"
+  },
+  {
+    "id": "scikitlearn",
+    "name": "ScikitLearn",
+    "file": "ScikitLearn-Dark.svg"
+  },
+  {
+    "id": "selenium",
+    "name": "Selenium",
+    "file": "Selenium.svg"
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry",
+    "file": "Sentry.svg"
+  },
+  {
+    "id": "sequelize",
+    "name": "Sequelize",
+    "file": "Sequelize-Light.svg"
+  },
+  {
+    "id": "sketchup",
+    "name": "Sketchup",
+    "file": "Sketchup-Light.svg"
+  },
+  {
+    "id": "solidjs",
+    "name": "SolidJS",
+    "file": "SolidJS-Light.svg"
+  },
+  {
+    "id": "solidity",
+    "name": "Solidity",
+    "file": "Solidity.svg"
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "file": "Spotify-Light.svg"
+  },
+  {
+    "id": "spring",
+    "name": "Spring",
+    "file": "Spring-Light.svg"
+  },
+  {
+    "id": "stackoverflow",
+    "name": "StackOverflow",
+    "file": "StackOverflow-Light.svg"
+  },
+  {
+    "id": "styledcomponents",
+    "name": "StyledComponents",
+    "file": "StyledComponents.svg"
+  },
+  {
+    "id": "sublime",
+    "name": "Sublime",
+    "file": "Sublime-Light.svg"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "file": "Supabase-Light.svg"
+  },
+  {
+    "id": "svelte",
+    "name": "Svelte",
+    "file": "Svelte.svg"
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "file": "Swift.svg"
+  },
+  {
+    "id": "symfony",
+    "name": "Symfony",
+    "file": "Symfony-Light.svg"
+  },
+  {
+    "id": "tailwindcss",
+    "name": "TailwindCSS",
+    "file": "TailwindCSS-Light.svg"
+  },
+  {
+    "id": "tauri",
+    "name": "Tauri",
+    "file": "Tauri-Light.svg"
+  },
+  {
+    "id": "tensorflow",
+    "name": "TensorFlow",
+    "file": "TensorFlow-Light.svg"
+  },
+  {
+    "id": "terraform",
+    "name": "Terraform",
+    "file": "Terraform-Light.svg"
+  },
+  {
+    "id": "threejs",
+    "name": "ThreeJS",
+    "file": "ThreeJS-Light.svg"
+  },
+  {
+    "id": "twitter",
+    "name": "Twitter",
+    "file": "Twitter.svg"
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "file": "TypeScript.svg"
+  },
+  {
+    "id": "ubuntu",
+    "name": "Ubuntu",
+    "file": "Ubuntu-Light.svg"
+  },
+  {
+    "id": "unity",
+    "name": "Unity",
+    "file": "Unity-Light.svg"
+  },
+  {
+    "id": "unrealengine",
+    "name": "UnrealEngine",
+    "file": "UnrealEngine.svg"
+  },
+  {
+    "id": "v",
+    "name": "V",
+    "file": "V-Light.svg"
+  },
+  {
+    "id": "vim",
+    "name": "VIM",
+    "file": "VIM-Light.svg"
+  },
+  {
+    "id": "vscode",
+    "name": "VSCode",
+    "file": "VSCode-Light.svg"
+  },
+  {
+    "id": "vscodium",
+    "name": "VSCodium",
+    "file": "VSCodium-Light.svg"
+  },
+  {
+    "id": "vala",
+    "name": "Vala",
+    "file": "Vala.svg"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "file": "Vercel-Light.svg"
+  },
+  {
+    "id": "verilog",
+    "name": "Verilog",
+    "file": "Verilog.svg"
+  },
+  {
+    "id": "visualstudio",
+    "name": "VisualStudio",
+    "file": "VisualStudio-Light.svg"
+  },
+  {
+    "id": "vite",
+    "name": "Vite",
+    "file": "Vite-Light.svg"
+  },
+  {
+    "id": "vitest",
+    "name": "Vitest",
+    "file": "Vitest-Light.svg"
+  },
+  {
+    "id": "vuejs",
+    "name": "VueJS",
+    "file": "VueJS-Light.svg"
+  },
+  {
+    "id": "vuetify",
+    "name": "Vuetify",
+    "file": "Vuetify-Light.svg"
+  },
+  {
+    "id": "webassembly",
+    "name": "WebAssembly",
+    "file": "WebAssembly.svg"
+  },
+  {
+    "id": "webstorm",
+    "name": "WebStorm",
+    "file": "WebStorm-Light.svg"
+  },
+  {
+    "id": "webflow",
+    "name": "Webflow",
+    "file": "Webflow.svg"
+  },
+  {
+    "id": "webpack",
+    "name": "Webpack",
+    "file": "Webpack-Light.svg"
+  },
+  {
+    "id": "windicss",
+    "name": "WindiCSS",
+    "file": "WindiCSS-Light.svg"
+  },
+  {
+    "id": "windows",
+    "name": "Windows",
+    "file": "Windows-Light.svg"
+  },
+  {
+    "id": "wordpress",
+    "name": "Wordpress",
+    "file": "Wordpress.svg"
+  },
+  {
+    "id": "workers",
+    "name": "Workers",
+    "file": "Workers-Light.svg"
+  },
+  {
+    "id": "xd",
+    "name": "XD",
+    "file": "XD.svg"
+  },
+  {
+    "id": "yarn",
+    "name": "Yarn",
+    "file": "Yarn-Light.svg"
+  },
+  {
+    "id": "yew",
+    "name": "Yew",
+    "file": "Yew-Light.svg"
+  },
+  {
+    "id": "zig",
+    "name": "Zig",
+    "file": "Zig-Light.svg"
+  },
+  {
+    "id": "p5js",
+    "name": "p5js",
+    "file": "p5js.svg"
+  }
+]

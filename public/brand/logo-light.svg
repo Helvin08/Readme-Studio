@@ -1,0 +1,8 @@
+<svg width="260" height="64" viewBox="0 0 260 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="8" width="48" height="48" rx="12" fill="#7C6BFF"/>
+  <path d="M16 41V23L28 33.5L40 23V41" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 33.5V42" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="40" cy="18.5" r="2.8" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="64" y="33" fill="#111318" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" letter-spacing="-0.4">README Studio</text>
+  <text x="64" y="50" fill="#52525B" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.2">Create. Customize. Showcase.</text>
+</svg>
