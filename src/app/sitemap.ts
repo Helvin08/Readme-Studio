@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = (
-    process.env.NEXT_PUBLIC_SITE_URL || "https://readme-studio.vercel.app"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://readme-studio-psi.vercel.app"
   ).replace(/\/$/, "");
 
   const lastModified = new Date("2026-12-18");

@@ -6,7 +6,7 @@ import { ToastProvider } from "@/components/ui/toast";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://readme-studio.vercel.app"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://readme-studio-psi.vercel.app"
   ),
   title: "README Studio — Create. Customize. Showcase.",
   description:
